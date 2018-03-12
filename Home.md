@@ -1,4 +1,4 @@
-#Welcome to the PokeHelp-Bot wiki!
+# Welcome to the PokeHelp-Bot wiki!
 ## User Commands
 ![Img](https://raw.githubusercontent.com/JennerPalacios/PokeHelp-Bot/master/img/screenShots/cmdUsers.png)
 .
