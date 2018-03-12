@@ -22,3 +22,4 @@ Welcome to the PokeHelp-Bot wiki!
 ![Img](https://raw.githubusercontent.com/JennerPalacios/PokeHelp-Bot/master/img/screenShots/norrisJokes.png)
 ![Img](https://raw.githubusercontent.com/JennerPalacios/PokeHelp-Bot/master/img/screenShots/triviaCmd.png)
 ![Img](https://raw.githubusercontent.com/JennerPalacios/PokeHelp-Bot/master/img/screenShots/systemLevelPoints.png)
+![Img](https://raw.githubusercontent.com/JennerPalacios/PokeHelp-Bot/master/img/screenShots/roleSync.png)
